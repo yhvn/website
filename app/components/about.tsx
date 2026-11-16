@@ -3,6 +3,7 @@ import Image from "next/image";
 const BLOG_URL = "https://tungdevpro.github.io";
 
 const links = [
+  { label: "Work with me", href: "/contact" },
   { label: "Blog", href: BLOG_URL },
   { label: "GitHub", href: "https://github.com/tungdevpro" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/tungdevpro" },
@@ -60,7 +61,7 @@ export function About() {
           </p>
           <p className="mt-5 max-w-[34rem] text-lg leading-relaxed text-ink sm:text-xl">
             I&apos;m open to mobile and Rust work, and to collaborating on open
-            source. Email is the quickest way to reach me.
+            source. The contact page is the quickest way to reach me.
           </p>
 
           <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-base font-medium">

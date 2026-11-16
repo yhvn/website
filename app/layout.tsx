@@ -13,6 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.yhlabs.io.vn"),
+  alternates: { canonical: "/" },
   title: "yh.Labs — Open source mobile apps and Rust software",
   description:
     "Free, open source Flutter, Android, iOS and Rust projects by Andrew Do, for anyone to use, learn from, and contribute to.",
